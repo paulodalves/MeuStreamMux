@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darkk2493.github.io/MeuStreamMux/sitemap.xml
